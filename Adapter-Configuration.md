@@ -6,7 +6,7 @@
 * Technical name: Short description for the sawtooth (do not use blanks or similar in name). This name will be used in objects view
 * Description: Description, just for better understanding.
 
-Use (+) to add a new sawtooth and (x) do delete one.
+Use (+) to add a new sawtooth and (x) to delete one.
 
 
 ## Objects
