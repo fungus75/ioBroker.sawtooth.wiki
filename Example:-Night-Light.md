@@ -1,9 +1,18 @@
 # Example Child Night Light
 
-Assumption: Child Room has a Philips HUE light and the HUE Adapter is installed and configured in ioBroker
+## Problem
+I wanted to have a light, 
+* that works as normal during the day (the day started at 06:00).
+* starting at 20:00: if someone turns the light on, the light should start from fully turned on down to off in a period of about 30 minutes
+* starting at 22:00: if someone turns the light on, the light should start from fully turned on down to off in a period of about 10 minutes
+
+
+## Assumption
+Child Room has a Philips HUE light and the HUE Adapter is installed and configured in ioBroker
 
 ![image](https://user-images.githubusercontent.com/2380224/191014944-33d86f87-6c09-4f5c-9ca2-3cd781f4fc19.png)
 
+## Solution
 In this example there is at least one SawTooth configured with the technical name "zimmerdavid". For SawTooth-Configuration see the documentation in the wiki.
 
 Following Config:
@@ -16,10 +25,6 @@ Because HUE has the following behavier:
 * Level = 0 means: Light turned off
 * Level = 100 means: Light fully turned on.
 
-I wanted to have a light, 
-* that works as normal during the day (the day started at 06:00).
-* starting at 20:00: if someone turns the light on, the light should start from fully turned on down to off in a period of about 30 minutes
-* starting at 22:00: if someone turns the light on, the light should start from fully turned on down to off in a period of about 10 minutes
 
 Slow-Mode:
 
