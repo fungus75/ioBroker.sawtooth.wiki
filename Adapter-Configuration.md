@@ -1,5 +1,6 @@
 # How To configure the adapter
 
+## Adatper-Config
 ![image](https://user-images.githubusercontent.com/2380224/191014473-bf33fe75-f443-46bb-a22b-082d019eca4e.png)
 
 * Technical name: Short description for the sawtooth (do not use blanks or similar in name). This name will be used in objects view
@@ -8,7 +9,7 @@
 Use (+) to add a new sawtooth and (x) do delete one.
 
 
-
+## Objects
 After 1 minute the following objects would be created:
 
 ![image](https://user-images.githubusercontent.com/2380224/191014944-33d86f87-6c09-4f5c-9ca2-3cd781f4fc19.png)
