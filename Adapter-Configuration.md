@@ -5,6 +5,10 @@
 * Technical name: Short description for the sawtooth (do not use blanks or similar in name). This name will be used in objects view
 * Description: Description, just for better understanding.
 
+Use (+) to add a new sawtooth and (x) do delete one.
+
+
+
 After 1 minute the following objects would be created:
 
 ![image](https://user-images.githubusercontent.com/2380224/191014944-33d86f87-6c09-4f5c-9ca2-3cd781f4fc19.png)
@@ -18,4 +22,4 @@ After 1 minute the following objects would be created:
 * reset = if set to yes (or if pushed) the currentValue would be set to ether minValue or maxValue (as configured by resetMode)
 * resetMode = configures if the currentValue should be set to minValue or maxValue as soon as reset was pushed
 
-Use (+) to add a new sawtooth and (x) do delete one.
+
