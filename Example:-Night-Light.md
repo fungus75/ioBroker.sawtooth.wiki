@@ -6,6 +6,12 @@ Assumption: Child Room has a Philips HUE light and the HUE Adapter is installed 
 
 In this example there is at least one SawTooth configured with the technical name "zimmerdavid". For SawTooth-Configuration see the documentation in the wiki.
 
+Following Config:
+* MaxValue = 100 (maximum light for HUE)
+* MinValue = 0 (Minimum light, or turned of for HUE)
+* Increment = 0 (disabled, do nothing currently)
+* Readonly = false, because HUE sets the current Value according to the current light configuration
+
 Because HUE has the following behavier:
 * Level = 0 means: Light turned off
 * Level = 100 means: Light fully turned on.
@@ -31,4 +37,12 @@ Now the output of the HUE adapter and the SawTooth adapter has to be linked toge
 
 The first if block checks, if the hue-level equals to 0. If so, it also sets on to false to really turns the HUE of.
 
+
+The different speeds and behaviors of the sawtooth-adapter could be done with a time-scheduled adjustment of the increase-parameter:
+
+![image](https://user-images.githubusercontent.com/2380224/191017039-7514f29e-7248-4824-bb6a-18c68d97ef4b.png)
+
+* At 06:00 ==> increase was set to 0 which means: do nothing
+* At 20:00 ==> increase was set to -3 which means: go down from max to min with decreasing 3 each run.
+* At 22:00 ==> increase was set to -10 which means: go down from max to min with decreasing 10 each run.
 
