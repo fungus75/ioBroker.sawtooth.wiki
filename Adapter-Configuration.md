@@ -17,3 +17,5 @@ After 1 minute the following objects would be created:
 * readOnly = if set to true, the currentValue could not be changed from outside, only from the adapter itself
 * reset = if set to yes (or if pushed) the currentValue would be set to ether minValue or maxValue (as configured by resetMode)
 * resetMode = configures if the currentValue should be set to minValue or maxValue as soon as reset was pushed
+
+Use (+) to add a new sawtooth and (x) do delete one.
