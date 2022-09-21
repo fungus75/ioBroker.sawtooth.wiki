@@ -37,7 +37,8 @@ If the adapter decreases 10 numbers a step (or a minute), it takes 10 minutes (1
 
 Now the output of the HUE adapter and the SawTooth adapter has to be linked together. I have done this with a blocky-script:
 
-![image](https://user-images.githubusercontent.com/2380224/191016848-d900e6c8-ed47-43bb-85d6-fdb12d052f28.png)
+![image](https://user-images.githubusercontent.com/2380224/191586608-e5a77af9-1355-4e19-a23f-7c97a7a830f6.png)
+
 
 
 The first if block checks, if the hue-level equals to 0. If so, it also sets on to false to really turns the HUE of.
