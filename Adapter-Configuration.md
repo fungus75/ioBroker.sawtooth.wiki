@@ -22,5 +22,8 @@ After 1 minute the following objects would be created:
 * readOnly = if set to true, the currentValue could not be changed from outside, only from the adapter itself
 * reset = if set to yes (or if pushed) the currentValue would be set to ether minValue or maxValue (as configured by resetMode)
 * resetMode = configures if the currentValue should be set to minValue or maxValue as soon as reset was pushed
-
+* bounceMode = what to do, if boundaries (maxValue/minValue) are reached:
+ * Stay = stay at the value
+ * JumpToOtherEnd = Jump from Min-Value to Max-Value and vice/versa
+ * InvertIncrement = Flip Increment from positive to negative value (turn increasing sawtooth to decreasing one and vice/versa)
 
